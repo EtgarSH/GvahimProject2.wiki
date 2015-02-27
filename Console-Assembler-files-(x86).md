@@ -8,6 +8,8 @@ Console asm has been written because of the need for methods for the Console int
 
 ### macro Write (byte Char)
 Prints char (ASCII)
+Usage:
+`Write 'P'`
 
 ### macro WriteSeq (offset Location)
 Prints the string in ds:Location -> '$'.
