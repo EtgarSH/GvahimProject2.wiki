@@ -4,11 +4,13 @@ Console asm has been written because of the need for methods for the Console int
 * ConsoleP.asm - The Console Procedures.
 * ConsoleM.asm - The Console Macros - for better interface for the programmer.
 
+***
+
 ## Macros
 
 ### macro Write (byte Char)
 Prints char (ASCII)
-Usage:
+*Usage:
 `Write 'P'`
 
 ### macro WriteSeq (offset Location)
