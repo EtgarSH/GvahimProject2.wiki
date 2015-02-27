@@ -4,6 +4,7 @@ ConsoleP.asm - The Console Procedures.
 ConsoleM.asm - The Console Macros - for better interface for the programmer client.
 
 ## Macros
+
 ### macro Write (byte Char)
 Prints char (ASCII)
 
