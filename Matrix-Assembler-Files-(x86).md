@@ -1,5 +1,5 @@
 There are two files for the arrays:
-* MatrixP.asm - Contains the procedures for the arrays.
+* MatrixP.asm - Contains the procedures for the matrix.
 * MatrixM.asm - Contains the macros for the matrix.
 
 ***
