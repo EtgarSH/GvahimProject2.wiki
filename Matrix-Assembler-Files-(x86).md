@@ -99,6 +99,8 @@ CODESEG
 Calculates the sum of a specific row.
 </p>
 
+***
+
 ### macro GetRow (offset matrix, byte i) -> si
 <p>
    calculates the offset of a specific row (as an Array.asm array).
